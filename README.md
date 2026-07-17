@@ -23,7 +23,7 @@ The codebase is forked from [rectified-flow-pytorch](https://github.com/lucidrai
 Please refer to the environment setting for this [codebase](https://github.com/lucidrains/rectified-flow-pytorch).
 
 ## Experiments
-Please download all dataset splits and checkpoints [here]().
+Please download all dataset splits and checkpoints [here](https://drive.google.com/drive/folders/1_rVyG7DWAOnx1XPKIBKZ5A__J1iov4iI?usp=sharing).
 
 #### Train a Rectified Flow Model (CIFAR-10, SVHN, ImageNet1k. MSCOCO)
 ```
@@ -51,7 +51,7 @@ cal_train_val_loss.py
 
 
 ## Remarks
-### You should be able to reproduce all the results reported in the paper. 
+### With all checkpoints and data splits([here](https://drive.google.com/drive/folders/1_rVyG7DWAOnx1XPKIBKZ5A__J1iov4iI?usp=sharing)), you should be able to reproduce all the results reported in the paper. 
 
 ### Please email Mingxing ([mingxing.rao@vanderbilt.edu](mailto:mingxing.rao@vanderbilt.edu)) if you have additional questions for reproduction.
 

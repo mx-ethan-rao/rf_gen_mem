@@ -24,8 +24,8 @@ except ImportError:
     print("Warning: pillow-heif not installed — HEIC skipped. Install: pip install pillow-heif")
 
 # --- Configuration ---
-CHECKPOINT_PATH = '/cranberry/ethanrao/RF/IMNT64_centered/IMNT64_centered_rf.pt'
-DATA_ROOT = '/cranberry/ethanrao/RF/IMNT64/data1'
+CHECKPOINT_PATH = '/gdrive/data-and-ckpt/imnet64/IMNT64_centered_rf_uniform.pt'
+DATA_ROOT = '/gdrive/data-and-ckpt/imnet64/data'
 
 ATTACK_T = 0.30
 BATCH_SIZE = 128

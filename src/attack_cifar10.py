@@ -24,9 +24,9 @@ except ImportError:
     print("Warning: pillow-heif not installed — HEIC skipped. Install: pip install pillow-heif")
 
 # --- Configuration ---
-CHECKPOINT_PATH = '/cranberry/ethanrao/RF/CIFAR10/cifar10_rf.pt'
-DATA_ROOT = '/cranberry/ethanrao/SimA/CIFAR10'
-SPLIT_FILE = '/cranberry/ethanrao/RF/CIFAR10/CIFAR10_train_ratio0.5.npz'
+CHECKPOINT_PATH = '/gdrive/data-and-ckpt/cifar10/cifar10_rf_uniform.pt'
+DATA_ROOT = '/gdrive/data-and-ckpt/cifar10/data'
+SPLIT_FILE = '/gdrive/data-and-ckpt/cifar10/CIFAR10_train_ratio0.5.npz'
 
 ATTACK_T = 0.5
 BATCH_SIZE = 128

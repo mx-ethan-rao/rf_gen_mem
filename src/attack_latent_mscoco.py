@@ -23,8 +23,8 @@ from diffusers import AutoencoderKL
 from rectified_flow_pytorch import RectifiedFlow, Unet
 
 # ── Configuration ─────────────────────────────────────────────────────────────
-CHECKPOINT_PATH = '/cranberry/ethanrao/RF/MSCOCO/checkpoints/latent_rf_mscoco/checkpoint.45000.pt'
-DATA_ROOT       = '/cranberry/ethanrao/cvpr_2026/MSCOCO/coco2017_val_splits'
+CHECKPOINT_PATH = '/gdrive/data-and-ckpt/mscoco/mscoco_rf_uniform.pt'
+DATA_ROOT       = '/gdrive/data-and-ckpt/mscoco/data'
 VAE_REPO        = 'stabilityai/sd-vae-ft-mse'
 VAE_SCALE       = 0.18215
 

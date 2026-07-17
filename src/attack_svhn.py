@@ -24,9 +24,9 @@ except ImportError:
     print("Warning: pillow-heif not installed — HEIC skipped. Install: pip install pillow-heif")
 
 # --- Configuration ---
-CHECKPOINT_PATH = '/cranberry/ethanrao/RF/SVHN/svhn_rf.pt'
-DATA_ROOT = '/cranberry/ethanrao/RF/SVHN/data'
-SPLIT_FILE = '/cranberry/ethanrao/RF/SVHN/svhn_mia_split.npz'
+CHECKPOINT_PATH = '/gdrive/data-and-ckpt/svhn/svhn_rf_uniform.pt'
+DATA_ROOT = '/gdrive/data-and-ckpt/svhn/data'
+SPLIT_FILE = '/gdrive/data-and-ckpt/svhn/svhn_mia_split.npz'
 
 ATTACK_T = 0.45
 BATCH_SIZE = 128
